@@ -4,7 +4,7 @@ Aplicação desktop em C# e WPF que analisa a MFT de volumes NTFS e tenta recupe
 
 ## Executar a versão pronta
 
-1. Na aba **Releases** do GitHub, baixe `RecoveryLab.exe` na lista de arquivos (**Assets**). A versão publicada é para Windows x64.
+1. Na aba **Releases** do GitHub, baixe [`RecoveryLab.exe`](https://github.com/leonmaximos/recovery-lab/releases/latest/download/RecoveryLab.exe) na lista de arquivos (**Assets**). A versão publicada é para Windows x64.
 2. Clique com o botão direito em `RecoveryLab.exe` e escolha **Executar como administrador**. O executável já inclui o runtime do .NET.
 
 ## Executar a partir do código-fonte
